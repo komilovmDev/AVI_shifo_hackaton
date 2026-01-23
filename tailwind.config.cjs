@@ -3,18 +3,19 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        surface: "#f7fafc",
-        "medical-blue": "#e6f2ff",
-        "medical-green": "#2bb673",
-        "soft-gray": "#edf1f5",
-        "text-primary": "#1f2937",
-        "text-muted": "#6b7280"
+        surface: "transparent",
+        "medical-blue": "#eaf2ff",
+        "medical-green": "#3bc6b8",
+        "soft-gray": "rgba(255, 255, 255, 0.35)",
+        "text-primary": "#1c1c1e",
+        "text-muted": "#8e8e93",
+        "ios-blue": "#0a84ff"
       },
       boxShadow: {
-        card: "0 10px 30px rgba(15, 23, 42, 0.08)"
+        card: "0 14px 36px rgba(15, 23, 42, 0.08)"
       },
       borderRadius: {
-        xl: "16px"
+        xl: "18px"
       },
       fontFamily: {
         sans: [
